@@ -1,0 +1,120 @@
+* {	
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+} 
+
+h1 {
+  text-align: center;
+  padding-top: 20px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff5e9;
+  color: #1a4d88;
+  line-height: 1.6; /
+}
+
+.container {
+  max-width: 1000px;
+  max-width: 1100px;
+}
+
+.hero {
+  padding: 20px 20px;
+}
+
+.hero-content { 
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  object-fit: cover; 
+}
+
+.hero-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.hero-text p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.section {
+  padding: 10px 24px;
+}
+
+.section h2 {
+  text-align: left;
+  margin-bottom: 10px;
+  color: #7a3b3b;
+}
+
+.section h3 {
+  text-align: left;
+  margin-bottom: 10px;
+  color: #7a3b3b;
+}
+
+
+.card {
+  background-color: #ffffff;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid #5b6066;
+  border-radius: 20px; /*ujung garis membulat.*/
+}
+
+.card ol,ul {
+  color: #000000;
+  font-size: 0.9rem;  
+  padding: 0px 30px;
+}
+
+#kontak {
+  padding: 20px 0px;
+  text-align: center;
+}
+
+#kontak h4 {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  position: relative;
+  line-height: 2; 
+}
+
+.contact-list a {
+  text-decoration: none;
+  color: #3498db;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+  color: #94bfdb;
+}
+
+footer {
+  background-color: #0f2747;
+  color: white;
+  text-align: center;
+  padding: 40px;
+  font-size: 14px;
+} 
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+}
